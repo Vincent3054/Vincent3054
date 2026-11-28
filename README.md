@@ -28,14 +28,6 @@ Any questions, or want to get involved, please get in touch. Thanks for visiting
 <!-- Apart from coding, I also maintain a blog - you can find my articles on my website at [martinheinz.dev](https://martinheinz.dev/) as well as on [Medium](https://medium.com/@martin.heinz) and [DEV.to](https://dev.to/martinheinz). -->
 
 <!-- A sample of my recent articles: -->
-### Blog posts
-<!-- BLOG-POST-LIST:START -->
-- [[Other]Code Smells 程式碼異味](https://Vincent3054.github.io/post/notes/codesmells/)
-- [[Other]Visual Studio 2022 開發工具大補帖](https://Vincent3054.github.io/post/notes/visualstudio2022/)
-- [[FrontEnd]輕鬆打造漂亮表單：從Element到Style的實用技巧](https://Vincent3054.github.io/post/notes/formelementandformstyle/)
-- [[Azure]Azure Blob Storage介紹及案例](https://Vincent3054.github.io/post/notes/azure-blob-storage/)
-- [[AI]NijiJourney：史上最強的二次元 AI 繪圖工具](https://Vincent3054.github.io/post/10minute/nijijourney-ai-artist/)
-<!-- BLOG-POST-LIST:END \-->
 
  ###  My GitHub Stats
  
